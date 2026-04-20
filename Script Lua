@@ -1,0 +1,10 @@
+local l = game:GetService("Lighting")
+l.Ambient = Color3.fromRGB(255, 0, 0)
+l.OutdoorAmbient = Color3.fromRGB(255, 0, 0)
+l.ColorShift_Top = Color3.fromRGB(255, 0, 0)
+local s = Instance.new("Sky", l)
+s.SkyboxBk, s.SkyboxDn, s.SkyboxFt, s.SkyboxLf, s.SkyboxRt, s.SkyboxUp = "rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408", "rbxassetid://201208408"
+
+local m = Instance.new("Hint", game.Workspace)
+m.Text = "SYSTEM BY ERRORWALKER404"
+print("Sky turned red by ErrorWalker404")
